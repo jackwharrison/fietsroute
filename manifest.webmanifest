@@ -1,6 +1,6 @@
 {
-  "name": "Fietsroute Verrassing",
-  "short_name": "Fietsroute",
+  "name": "PJ's Routefinder",
+  "short_name": "PJ's Routefinder",
   "description": "Elke keer een nieuw fietsrondje vanaf huis.",
   "lang": "nl",
   "start_url": "./",
